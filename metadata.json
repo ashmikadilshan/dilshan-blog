@@ -1,0 +1,6 @@
+{
+  "name": "Dilshan Blogs",
+  "description": "A premium and modern personal developer blog website sharing insights on Web Development, Software Engineering, and the latest tech frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
